@@ -1,0 +1,12 @@
+{
+  "name": "secure-report",
+  "version": "1.0.0",
+  "description": "ระบบรายงานช่องโหว่ (Vulnerability Reporting Platform) สำหรับการค้นพบและรายงานช่องโหว่ด้านความปลอดภัย",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

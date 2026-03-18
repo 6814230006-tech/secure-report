@@ -1,0 +1,18 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8080:80"
+    volumes:
+      - .:/var/www/html/
+    depends_on:
+      - db
+
+  db:
+    image: mariadb:10.11 # หรือ mysql:8.0
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root_password
+      MYSQL_DATABASE: secure_platform_db
+    volumes:
+      - ./db_setup.sql:/docker-entrypoint-initdb.d/setup.sql

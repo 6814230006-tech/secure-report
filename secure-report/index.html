@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🛡️ Vulnerability Platform - Quick Start</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white">
+    <nav class="bg-gray-800 p-4 shadow-lg">
+        <div class="max-w-6xl mx-auto">
+            <h1 class="text-3xl font-bold">🛡️ Secure Vulnerability Platform</h1>
+        </div>
+    </nav>
+
+    <div class="max-w-6xl mx-auto p-6">
+        <!-- Setup Instructions -->
+        <div class="mb-8">
+            <h2 class="text-3xl font-bold mb-6">📋 Quick Start Guide</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                <!-- Step 1 -->
+                <div class="bg-gray-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-4">✅ ขั้นที่ 1: ตั้งค่า Database (ถ้าใช้ XAMPP)</h3>
+                    <ol class="space-y-2 text-gray-300">
+                        <li>1. เปิด XAMPP Control Panel</li>
+                        <li>2. Start Apache และ MySQL</li>
+                        <li>3. Create database: <code class="bg-gray-700 px-2 py-1 rounded">secure_platform_db</code></li>
+                        <li>4. เลือก Import นำไฟล์ฐานข้อมูล <code class="bg-gray-700 px-2 py-1 rounded">db_setup.sql</code> จากนั้นกด Import</li>
+                    </ol>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="bg-gray-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-4">📝 ขั้นที่ 2: สมัครสมาชิก</h3>
+                    <p class="text-gray-300 mb-4">สร้าง Account ด้วย Role ที่คุณต้องการ:</p>
+                    <ul class="space-y-2 text-gray-300">
+                        <li>🔍 <strong>Researcher</strong> - ผู้ค้นพบช่องโหว่</li>
+                        <li>👨‍💼 <strong>Admin</strong> - ผู้ดูแลระบบ</li>
+                    </ul>
+                    <a href="register.php" class="inline-block mt-4 bg-green-600 px-6 py-2 rounded hover:bg-green-700 transition">
+                        → ไปสมัครสมาชิก
+                    </a>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="bg-gray-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-4">🔑 ขั้นที่ 3: เข้าสู่ระบบ</h3>
+                    <p class="text-gray-300 mb-4">ใช้ Email และ Password ที่สร้างไว้</p>
+                    <a href="login.php" class="inline-block bg-blue-600 px-6 py-2 rounded hover:bg-blue-700 transition">
+                        → ไปเข้าสู่ระบบ
+                    </a>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="bg-gray-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-4">📊 ขั้นที่ 4: ใช้งาน Platform</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li>✅ ดูรายงานใน Dashboard</li>
+                        <li>✅ ส่งรายงาน Vulnerability ใหม่</li>
+                        <li>✅ ตรวจสอบรายละเอียดรายงาน</li>
+                        <li>✅ เพิ่มความเห็น (Comments)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features Overview -->
+        <div class="mb-8">
+            <h2 class="text-2xl font-bold mb-4">🎯 Features</h2>
+            
+            <div class="bg-gray-800 p-6 rounded-lg space-y-4">
+                <div class="border-l-4 border-blue-500 pl-4">
+                    <h4 class="font-bold text-blue-300">🔐 Security Features</h4>
+                    <ul class="text-gray-300 space-y-1 mt-2">
+                        <li>✅ ป้องกัน SQL Injection ด้วย Prepared Statements</li>
+                        <li>✅ ป้องกัน Brute-force ด้วย Rate Limiting</li>
+                        <li>✅ ป้องกัน XSS ด้วย HTML Escaping</li>
+                        <li>✅ Password Hashing ด้วย bcrypt</li>
+                        <li>✅ Role-based Access Control</li>
+                    </ul>
+                </div>
+
+                <div class="border-l-4 border-green-500 pl-4">
+                    <h4 class="font-bold text-green-300">👥 Role-Based Dashboard</h4>
+                    <ul class="text-gray-300 space-y-1 mt-2">
+                        <li>🔍 <strong>Researcher</strong>: ดูเฉพาะรายงานของตัวเอง</li>
+                        <li>👨‍💼 <strong>Admin</strong>: ดูรายงานทั้งหมด + Filter</li>
+                    </ul>
+                </div>
+
+                <div class="border-l-4 border-yellow-500 pl-4">
+                    <h4 class="font-bold text-yellow-300">📝 Vulnerability Reporting</h4>
+                    <ul class="text-gray-300 space-y-1 mt-2">
+                        <li>✅ ส่งรายงาน Vulnerability ใหม่</li>
+                        <li>✅ OWASP Top 10 Dropdown</li>
+                        <li>✅ Proof of Concept (PoC) Support</li>
+                        <li>✅ Severity Levels</li>
+                    </ul>
+                </div>
+
+                <div class="border-l-4 border-purple-500 pl-4">
+                    <h4 class="font-bold text-purple-300">💬 Live Comments & Status Management</h4>
+                    <ul class="text-gray-300 space-y-1 mt-2">
+                        <li>✅ Real-time Comments</li>
+                        <li>✅ Status Updates (Pending, Under Review, Duplicate, Resolved)</li>
+                        <li>✅ Admin Only Actions</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Test Accounts -->
+        <div class="mb-8">
+            <h2 class="text-2xl font-bold mb-4">🧪 Test Accounts</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-gray-800 p-6 rounded-lg">
+                    <h4 class="font-bold text-green-300 mb-2">👨‍💼 Admin Account</h4>
+                    <p class="text-gray-300 text-sm">
+                        Email: <code class="bg-gray-700 px-2 py-1 rounded">testadmin@test.com</code><br>
+                        Password: <code class="bg-gray-700 px-2 py-1 rounded">admin123456</code>
+                    </p>
+                </div>
+
+                <div class="bg-gray-800 p-6 rounded-lg">
+                    <h4 class="font-bold text-blue-300 mb-2">🔍 Researcher Account</h4>
+                    <p class="text-gray-300 text-sm">
+                        Email: <code class="bg-gray-700 px-2 py-1 rounded">thananpothanan@gmail.com</code><br>
+                        Password: <code class="bg-gray-700 px-2 py-1 rounded">123456</code>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pages Overview -->
+        <div class="mb-8">
+            <h2 class="text-2xl font-bold mb-4">📄 Available Pages</h2>
+            
+            <div class="space-y-3">
+                <a href="register.php" class="block bg-gray-800 p-4 rounded hover:bg-gray-700 transition border-l-4 border-green-500">
+                    <h4 class="font-bold">Register Page</h4>
+                    <p class="text-gray-400 text-sm">สมัครสมาชิกใหม่</p>
+                </a>
+
+                <a href="login.php" class="block bg-gray-800 p-4 rounded hover:bg-gray-700 transition border-l-4 border-blue-500">
+                    <h4 class="font-bold">Login Page</h4>
+                    <p class="text-gray-400 text-sm">เข้าสู่ระบบ (ป้องกัน Brute-force)</p>
+                </a>
+
+                <div class="block bg-gray-800 p-4 rounded border-l-4 border-purple-500">
+                    <h4 class="font-bold">Dashboard Page</h4>
+                    <p class="text-gray-400 text-sm">หน้าแรกหลัง login (Role-based)</p>
+                </div>
+
+                <div class="block bg-gray-800 p-4 rounded border-l-4 border-yellow-500">
+                    <h4 class="font-bold">Vulnerability Submission</h4>
+                    <p class="text-gray-400 text-sm">ส่งรายงาน Vulnerability ใหม่</p>
+                </div>
+
+                <div class="block bg-gray-800 p-4 rounded border-l-4 border-red-500">
+                    <h4 class="font-bold">Report Details & Comments</h4>
+                    <p class="text-gray-400 text-sm">ดูรายละเอียดรายงานและความเห็น</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Troubleshooting -->
+        <div class="bg-red-900 text-red-200 p-6 rounded-lg">
+            <h3 class="text-lg font-bold mb-3">🔧 Troubleshooting</h3>
+            <ul class="space-y-2 text-sm">
+                <li>❌ <strong>Database Connection Error</strong> → ตรวจสอบ MySQL ใน XAMPP และ config/db.php</li>
+                <li>❌ <strong>403 Forbidden</strong> → ตรวจสอบ Role และ Session</li>
+                <li>❌ <strong>Cannot submit form</strong> → ตรวจสอบ input validation</li>
+                <li>❌ <strong>Too many login attempts</strong> → รอ 15 นาทีแล้วลองใหม่</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
